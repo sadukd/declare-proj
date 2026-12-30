@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<log xmlns="http://www.xes-standard.org/">
+  <extension name="Concept &amp; identity" prefix="concept" uri="http://www.xes-standard.org/concept.xesext"/>
+  <classifier name="Activity" keys="concept:name lifecycle:transition"/>
+  <string key="concept:name" value="Synthetic log"/>
+  <global scope="event">
+    <boolean key="approved" value="true"/>
+    <date key="time:timestamp" value="1970-01-01T00:00:00.123456789Z"/>
+  </global>
+  <global scope="trace"><string key="region" value="North"/></global>
+  <trace>
+    <event>
+      <string key="concept:name" value="Проверка &amp; обзор"></string>
+      <int key="items" value="-42"/>
+      <float key="cost" value="3.25"/>
+      <id key="record" value="00112233-4455-6677-8899-aabbccddeeff"/>
+      <date key="started" value="1969-12-31T23:59:59Z"/>
+      <string key="lifecycle:transition" value="complete"/>
+      <string key="note" value="&lt;ready&gt; &quot;yes&quot;"/>
+    </event>
+    <event>
+      <string key="concept:name" value="Finish"/>
+      <boolean key="approved" value="false"/>
+      <date key="time:timestamp" value="1970-01-01T01:00:02+01:00"/>
+    </event>
+  </trace>
+  <trace/>
+  <trace>
+    <event><string key="concept:name" value="Проверка &amp; обзор"/></event>
+    <event><string key="concept:name" value="Finish"/></event>
+  </trace>
+  <trace>
+    <event><string key="concept:name" value="Finish"/></event>
+    <event><string key="concept:name" value="Проверка &amp; обзор"/></event>
+  </trace>
+</log>

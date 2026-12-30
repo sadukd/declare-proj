@@ -1,0 +1,21 @@
+[package]
+name = "psilopogon"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+bxes = { git = "https://github.com/PM-IDE/workspace.git", rev = "4cc4d5c32aa68797fdc6314bd220afdf8fc89c67" }
+ficus = { git = "https://github.com/PM-IDE/workspace.git", rev = "4cc4d5c32aa68797fdc6314bd220afdf8fc89c67" }
+chrono = "0.4.42"
+roxmltree = "0.21"
+tempfile = "3.24"
+thiserror = "2"
+uuid = "1.19"
+
+[dev-dependencies]
+criterion = "0.8"
+
+[[bench]]
+name = "conversion"
+harness = false
